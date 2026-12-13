@@ -1,0 +1,20 @@
+{
+  "name": "dj_celery_panel",
+  "package": "dj-celery-panel",
+  "version": "1.0.0",
+  "title": "مكتبة dj_celery_panel للغة APL",
+  "description": "مكتبة dj_celery_panel للغة APL. كلمات عربية للغة APL تلف حزمة dj_celery_panel.",
+  "entry": "dj_celery_panel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dj-celery-panel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dj_celery_panel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dj_celery_panel"
+}
